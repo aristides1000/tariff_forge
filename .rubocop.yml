@@ -1,0 +1,9 @@
+plugins:
+  - rubocop-rspec
+
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 4.0
+
+Style/Documentation:
+  Enabled: true
